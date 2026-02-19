@@ -10,4 +10,19 @@
       <ProjectReference Include="..\Domain\Domain.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="FluentValidation" Version="8.2.2" />
+      <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="8.2.2" />
+      <PackageReference Include="MediatR" Version="14.0.0" />
+      <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Commands\" />
+      <Folder Include="Dto\" />
+      <Folder Include="Queries\" />
+      <Folder Include="Responses\" />
+      <Folder Include="Services\" />
+    </ItemGroup>
+
 </Project>
